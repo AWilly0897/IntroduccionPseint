@@ -173,3 +173,5 @@ Por ejemplo, si el número ingresado por pantalla es 123 el programa debe mostra
 CENTENA: 1
 DECENA: 2
 UNIDAD: 3
+
+Actualización GitHub Pages
